@@ -1,0 +1,90 @@
+♻️   Resuming from checkpoint: 3350 episodes done
+
+============================================================
+  LEVEL 3 PARALLEL | Workers: 6 | Budget: 1.00h
+============================================================
+
+🚀  All 6 workers launched. Waiting for completion...
+👷  Worker 0 started (Budget: 60.0m)
+👷  Worker 2 started (Budget: 60.0m)
+👷  Worker 1 started (Budget: 60.0m)
+👷  Worker 4 started (Budget: 60.0m)
+👷  Worker 5 started (Budget: 60.0m)
+👷  Worker 3 started (Budget: 60.0m)
+  Worker 4 | Ep   20 | states=1394
+  Worker 0 | Ep   20 | states=1090
+  Worker 3 | Ep   20 | states=1242
+  Worker 1 | Ep   20 | states=1497
+  Worker 2 | Ep   20 | states=1352
+  Worker 5 | Ep   20 | states=1518
+  Worker 0 | Ep   40 | states=1834
+  Worker 4 | Ep   40 | states=2133
+  Worker 3 | Ep   40 | states=2248
+  Worker 2 | Ep   40 | states=2197
+  Worker 5 | Ep   40 | states=2139
+  Worker 1 | Ep   40 | states=2331
+  Worker 0 | Ep   60 | states=2435
+  Worker 4 | Ep   60 | states=2763
+  Worker 3 | Ep   60 | states=2775
+  Worker 2 | Ep   60 | states=2861
+  Worker 1 | Ep   60 | states=2870
+  Worker 5 | Ep   60 | states=2701
+  Worker 0 | Ep   80 | states=2781
+  Worker 2 | Ep   80 | states=3202
+  Worker 4 | Ep   80 | states=3031
+  Worker 5 | Ep   80 | states=3087
+  Worker 3 | Ep   80 | states=3068
+  Worker 1 | Ep   80 | states=3276
+  Worker 2 | Ep  100 | states=3409
+  Worker 0 | Ep  100 | states=3184
+  Worker 3 | Ep  100 | states=3402
+  Worker 4 | Ep  100 | states=3455
+  Worker 5 | Ep  100 | states=3419
+  Worker 1 | Ep  100 | states=3615
+  Worker 3 | Ep  120 | states=3700
+  Worker 0 | Ep  120 | states=3569
+  Worker 2 | Ep  120 | states=3638
+  Worker 4 | Ep  120 | states=3651
+  Worker 5 | Ep  120 | states=3752
+  Worker 1 | Ep  120 | states=3865
+  Worker 0 | Ep  140 | states=3982
+  Worker 3 | Ep  140 | states=3995
+  Worker 2 | Ep  140 | states=3900
+  Worker 4 | Ep  140 | states=3853
+  Worker 1 | Ep  140 | states=4077
+  Worker 5 | Ep  140 | states=4006
+  Worker 0 | Ep  160 | states=4227
+  Worker 3 | Ep  160 | states=4306
+  Worker 2 | Ep  160 | states=4155
+  Worker 4 | Ep  160 | states=4134
+  Worker 1 | Ep  160 | states=4230
+  Worker 5 | Ep  160 | states=4318
+  Worker 0 | Ep  180 | states=4460
+  Worker 2 | Ep  180 | states=4299
+  Worker 3 | Ep  180 | states=4603
+  Worker 1 | Ep  180 | states=4458
+  Worker 4 | Ep  180 | states=4308
+  Worker 5 | Ep  180 | states=4550
+  Worker 0 | Ep  200 | states=4595
+  Worker 2 | Ep  200 | states=4487
+  Worker 3 | Ep  200 | states=4733
+  Worker 1 | Ep  200 | states=4584
+  Worker 4 | Ep  200 | states=4474
+  Worker 5 | Ep  200 | states=4699
+  Worker 0 | Ep  220 | states=4755
+  Worker 2 | Ep  220 | states=4761
+  Worker 3 | Ep  220 | states=4930
+  Worker 1 | Ep  220 | states=4834
+  Worker 4 | Ep  220 | states=4754
+  Worker 5 | Ep  220 | states=4891
+✅  Worker 1 done: 232 episodes (Saved to worker_1_qtable.pkl)
+✅  Worker 0 done: 237 episodes (Saved to worker_0_qtable.pkl)
+✅  Worker 5 done: 232 episodes (Saved to worker_5_qtable.pkl)
+✅  Worker 3 done: 233 episodes (Saved to worker_3_qtable.pkl)
+✅  Worker 4 done: 232 episodes (Saved to worker_4_qtable.pkl)
+✅  Worker 2 done: 235 episodes (Saved to worker_2_qtable.pkl)
+
+🏗️  Merging Parallel Results...
+
+🏆  PARALLEL TRAINING COMPLETE
+📦  Final Submission: submission_level3_parallel_session1.zip (10917 states)

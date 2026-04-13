@@ -1,0 +1,10 @@
+♻️   Resuming from checkpoint: 314 episodes, session 1
+  Loaded 13862 states from test-phase checkpoint
+
+============================================================
+  TEST PHASE SESSION 2 | Budget: 18.00h | Prior episodes: 314
+  Config: max_steps=1000 | walls=ALWAYS | difficulties=[0, 2, 3]
+============================================================
+
+🚀  Training | Difficulties: [0, 2, 3] | Walls: Always | Budget: 1080.0 min
+    Starting epsilon: 0.9638 | Total prior episodes: 314

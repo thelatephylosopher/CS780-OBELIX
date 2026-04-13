@@ -1,0 +1,32 @@
+  🌱 Seeded from training_state_level3.pkl: 13488 states
+
+============================================================
+  TEST PHASE SESSION 1 | Budget: 3.00h | Prior episodes: 0
+  Config: max_steps=1000 | walls=ALWAYS | difficulties=[0, 2, 3]
+============================================================
+
+🚀  Training | Difficulties: [0, 2, 3] | Walls: Always | Budget: 180.0 min
+    Starting epsilon: 1.0000 | Total prior episodes: 0
+  Ep    50 | eps=0.9942 | D0=-22976.9 | D2=-22449.9 | D3=-25866.4 | states= 13561 | 176.7m left
+  Ep   100 | eps=0.9885 | D0=-25341.0 | D2=-23465.9 | D3=-22272.8 | states= 13629 | 173.5m left
+  Ep   150 | eps=0.9827 | D0=-24600.3 | D2=-21277.8 | D3=-24500.8 | states= 13671 | 170.3m left
+  Ep   200 | eps=0.9769 | D0=-19839.2 | D2=-19700.8 | D3=-14613.1 | states= 13730 | 167.1m left
+💾  Checkpoint saved (200 episodes so far)
+  Ep   250 | eps=0.9712 | D0=-21636.3 | D2=-22928.8 | D3=-14424.9 | states= 13804 | 163.4m left
+  Ep   300 | eps=0.9654 | D0=-18334.5 | D2=-21215.8 | D3=-21261.0 | states= 13853 | 74.9m left
+
+  ✅ Training done: 314 episodes in 196.6 min
+     Difficulty 0: 105 episodes, last-20 mean = -19179.8
+     Difficulty 2: 105 episodes, last-20 mean = -20905.2
+     Difficulty 3: 104 episodes, last-20 mean = -19779.8
+💾  Checkpoint saved (314 episodes so far)
+
+📦  Submission ready: submission_test_phase_session1.zip
+
+============================================================
+  TEST PHASE SESSION 1 COMPLETE in 196.6 min
+  Total episodes trained: 314
+  Q-table: 13862 states
+  Submission file: submission_test_phase_session1.zip
+============================================================
+

@@ -1,0 +1,32 @@
+  🌱  Seeded from Level 2 checkpoint: 3532 episodes
+
+============================================================
+  LEVEL 3 SEEDED SESSION 1 | Budget: 1.00h | Prior episodes: 0
+============================================================
+
+🚀  Phase: No Walls (SEEDED) | Walls: False | Difficulty: 3 | Budget: 33.0 min
+  Ep    50 | mean50= -27539.8 | states= 10550 | 27.1m left
+  Ep   100 | mean50= -29050.9 | states= 10551 | 20.9m left
+  Ep   150 | mean50= -27106.9 | states= 10552 | 14.3m left
+  Ep   200 | mean50= -26502.3 | states= 10552 | 7.9m left
+  Ep   250 | mean50= -17282.2 | states= 10553 | 2.6m left
+  ✅ No Walls (SEEDED) done: 274 episodes in 33.0 min
+
+🚀  Phase: With Walls (SEEDED) | Walls: True | Difficulty: 3 | Budget: 27.0 min
+  Ep    50 | mean50= -48919.0 | states= 12706 | 21.2m left
+  Ep   100 | mean50= -66795.5 | states= 12944 | 15.1m left
+  Ep   150 | mean50= -43902.4 | states= 13113 | 8.8m left
+  Ep   200 | mean50= -38199.4 | states= 13333 | 3.1m left
+  ✅ With Walls (SEEDED) done: 226 episodes in 27.1 min
+💾  Checkpoint saved (500 episodes so far)
+
+📦  Submission ready: submission_level3_seeded_session1.zip
+
+============================================================
+  LEVEL 3 SEEDED SESSION 1 COMPLETE in 60.1 min
+  Total episodes trained: 500
+    No-walls: 274  |  Walls: 226
+  Merged Q-table: 13496 states
+  Submission file: submission_level3_seeded_session1.zip
+============================================================
+

@@ -1,0 +1,39 @@
+  ⭐ Starting FRESH Level 3 training (no seeding).
+
+============================================================
+  LEVEL 3 FRESH SESSION 1 | Budget: 2.00h | Prior episodes: 0
+============================================================
+
+🚀  Phase: No Walls (FRESH) | Walls: False | Difficulty: 3 | Budget: 66.0 min
+  Ep    50 | mean50= -25475.1 | states=   205 | 60.3m left
+  Ep   100 | mean50= -27643.9 | states=   237 | 54.4m left
+  Ep   150 | mean50= -35481.1 | states=   265 | 48.6m left
+  Ep   200 | mean50= -19181.5 | states=   287 | 43.0m left
+  Ep   250 | mean50= -23646.5 | states=   299 | 37.1m left
+  Ep   300 | mean50= -30749.8 | states=   307 | 30.0m left
+  Ep   350 | mean50= -25500.1 | states=   317 | 23.7m left
+  Ep   400 | mean50= -21314.8 | states=   324 | 13.1m left
+  Ep   450 | mean50= -20792.8 | states=   332 | 7.8m left
+  Ep   500 | mean50= -23874.7 | states=   340 | 2.0m left
+  ✅ No Walls (FRESH) done: 515 episodes in 66.1 min
+
+🚀  Phase: With Walls (FRESH) | Walls: True | Difficulty: 3 | Budget: 54.0 min
+  Ep    50 | mean50= -53568.5 | states=  2695 | 45.1m left
+  Ep   100 | mean50= -63243.8 | states=  3618 | 34.9m left
+  Ep   150 | mean50= -56810.1 | states=  4263 | 26.0m left
+  Ep   200 | mean50= -48925.6 | states=  4949 | 18.8m left
+  Ep   250 | mean50= -38597.6 | states=  5493 | 11.9m left
+  Ep   300 | mean50= -53131.1 | states=  5926 | 4.8m left
+  ✅ With Walls (FRESH) done: 332 episodes in 54.0 min
+💾  Checkpoint saved (847 episodes so far)
+
+📦  Submission ready: submission_level3_fresh_session1.zip
+
+============================================================
+  LEVEL 3 FRESH SESSION 1 COMPLETE in 120.1 min
+  Total episodes trained: 847
+    No-walls: 515  |  Walls: 332
+  Merged Q-table: 6182 states
+  Submission file: submission_level3_fresh_session1.zip
+============================================================
+

@@ -1,0 +1,71 @@
+=== MAC TURBO TRAINING STARTED ===
+Starting Training: 1500 eps | Walls: False | MaxSteps: 1200
+Ep   50/1500 | Avg100: -33899.6 | States: 166 | ETA: 111.8m
+Ep  100/1500 | Avg100: -31293.5 | States: 189 | ETA: 108.5m
+Ep  150/1500 | Avg100: -29167.6 | States: 213 | ETA: 101.4m
+Ep  200/1500 | Avg100: -27238.2 | States: 224 | ETA: 97.0m
+Ep  250/1500 | Avg100: -28110.8 | States: 237 | ETA: 93.2m
+Ep  300/1500 | Avg100: -32486.7 | States: 246 | ETA: 88.9m
+Ep  350/1500 | Avg100: -25039.0 | States: 251 | ETA: 83.8m
+Ep  400/1500 | Avg100: -28961.9 | States: 268 | ETA: 79.1m
+Ep  450/1500 | Avg100: -21860.0 | States: 278 | ETA: 74.4m
+Ep  500/1500 | Avg100: -29671.1 | States: 279 | ETA: 70.2m
+Ep  550/1500 | Avg100: -19990.5 | States: 288 | ETA: 65.2m
+Ep  600/1500 | Avg100: -16868.2 | States: 294 | ETA: 60.1m
+Ep  650/1500 | Avg100: -20470.2 | States: 294 | ETA: 55.7m
+Ep  700/1500 | Avg100: -16088.4 | States: 295 | ETA: 51.1m
+Ep  750/1500 | Avg100: -19118.1 | States: 300 | ETA: 46.9m
+Ep  800/1500 | Avg100: -16220.7 | States: 302 | ETA: 43.0m
+Ep  850/1500 | Avg100: -17237.6 | States: 303 | ETA: 39.3m
+Ep  900/1500 | Avg100: -15788.1 | States: 303 | ETA: 35.5m
+Ep  950/1500 | Avg100: -10713.7 | States: 305 | ETA: 31.9m
+Ep 1000/1500 | Avg100: -16526.5 | States: 307 | ETA: 28.5m
+Ep 1050/1500 | Avg100: -20660.5 | States: 311 | ETA: 25.3m
+Ep 1100/1500 | Avg100: -15256.5 | States: 312 | ETA: 22.1m
+Ep 1150/1500 | Avg100: -19178.8 | States: 312 | ETA: 19.2m
+Ep 1200/1500 | Avg100: -21569.2 | States: 312 | ETA: 16.4m
+Ep 1250/1500 | Avg100: -19185.5 | States: 315 | ETA: 13.6m
+Ep 1300/1500 | Avg100: -15695.4 | States: 316 | ETA: 10.8m
+Ep 1350/1500 | Avg100: -15131.4 | States: 317 | ETA:  8.1m
+Ep 1400/1500 | Avg100: -17806.9 | States: 317 | ETA:  5.4m
+Ep 1450/1500 | Avg100: -15356.7 | States: 319 | ETA:  2.7m
+Ep 1500/1500 | Avg100: -15464.3 | States: 321 | ETA:  0.0m
+Starting Training: 1500 eps | Walls: True | MaxSteps: 1200
+Ep   50/1500 | Avg100: -35490.5 | States: 1855 | ETA: 115.3m
+Ep  100/1500 | Avg100: -39664.2 | States: 3021 | ETA: 109.3m
+Ep  150/1500 | Avg100: -40867.3 | States: 3975 | ETA: 104.3m
+Ep  200/1500 | Avg100: -36351.6 | States: 5052 | ETA: 99.7m
+Ep  250/1500 | Avg100: -42877.7 | States: 5743 | ETA: 95.5m
+Ep  300/1500 | Avg100: -43016.0 | States: 6172 | ETA: 91.2m
+Ep  350/1500 | Avg100: -41313.1 | States: 6670 | ETA: 87.2m
+Ep  400/1500 | Avg100: -42161.3 | States: 7104 | ETA: 82.6m
+Ep  450/1500 | Avg100: -40194.1 | States: 7466 | ETA: 78.6m
+Ep  500/1500 | Avg100: -38459.5 | States: 7867 | ETA: 74.9m
+Ep  550/1500 | Avg100: -39346.7 | States: 8197 | ETA: 71.0m
+Ep  600/1500 | Avg100: -38711.8 | States: 8633 | ETA: 67.1m
+Ep  650/1500 | Avg100: -35584.0 | States: 8963 | ETA: 63.4m
+Ep  700/1500 | Avg100: -26704.3 | States: 9229 | ETA: 59.4m
+Ep  750/1500 | Avg100: -32315.5 | States: 9473 | ETA: 55.8m
+Ep  800/1500 | Avg100: -25275.7 | States: 9634 | ETA: 51.9m
+Ep  850/1500 | Avg100: -32909.5 | States: 9862 | ETA: 48.2m
+Ep  900/1500 | Avg100: -21770.0 | States: 9992 | ETA: 44.4m
+Ep  950/1500 | Avg100: -18988.4 | States: 10161 | ETA: 40.6m
+Ep 1000/1500 | Avg100: -16658.4 | States: 10254 | ETA: 36.8m
+Ep 1050/1500 | Avg100: -16922.3 | States: 10409 | ETA: 33.1m
+Ep 1100/1500 | Avg100: -12759.2 | States: 10515 | ETA: 29.3m
+Ep 1150/1500 | Avg100:  -7907.2 | States: 10572 | ETA: 25.6m
+Ep 1200/1500 | Avg100:  -4434.2 | States: 10634 | ETA: 22.0m
+Ep 1250/1500 | Avg100:  -4390.1 | States: 10678 | ETA: 18.3m
+Ep 1300/1500 | Avg100:  -3650.6 | States: 10719 | ETA: 14.6m
+Ep 1350/1500 | Avg100:  -1971.5 | States: 10775 | ETA: 11.0m
+Ep 1400/1500 | Avg100:   -411.5 | States: 10802 | ETA:  7.3m
+Ep 1450/1500 | Avg100:  -1964.2 | States: 10846 | ETA:  3.6m
+Ep 1500/1500 | Avg100:  -2506.7 | States: 10880 | ETA:  0.0m
+Traceback (most recent call last):
+  File "/Users/ri/Downloads/cs780/Capstone Project/CS780-OBELIX/train_mac_turbo.py", line 107, in <module>
+    save_q(merged, SAVE_PATH)
+  File "/Users/ri/Downloads/cs780/Capstone Project/CS780-OBELIX/train_mac_turbo.py", line 26, in save_q
+    q_dict = {int(k): v.tolist() for k, v in q_table.items()}
+  File "/Users/ri/Downloads/cs780/Capstone Project/CS780-OBELIX/train_mac_turbo.py", line 26, in <dictcomp>
+    q_dict = {int(k): v.tolist() for k, v in q_table.items()}
+AttributeError: 'list' object has no attribute 'tolist'

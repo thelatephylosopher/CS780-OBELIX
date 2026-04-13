@@ -1,0 +1,75 @@
+♻️   Resuming from checkpoint: 2039 episodes done
+
+============================================================
+  SESSION 2 | Budget: 3.0h | Prior episodes: 2039
+============================================================
+
+🚀  Phase: No Walls | Walls: False | Budget: 99 min
+  Ep  1036 | mean50=  -8510.5 | states=   307 | 95.4m left
+  Ep  1086 | mean50= -13882.5 | states=   309 | 92.1m left
+  Ep  1136 | mean50=  -9293.8 | states=   311 | 88.9m left
+  Ep  1186 | mean50= -11279.9 | states=   312 | 85.7m left
+  Ep  1236 | mean50=  -9870.9 | states=   313 | 82.7m left
+  Ep  1286 | mean50= -10685.9 | states=   313 | 79.5m left
+  Ep  1336 | mean50= -12398.1 | states=   313 | 76.6m left
+  Ep  1386 | mean50= -12490.9 | states=   313 | 73.4m left
+  Ep  1436 | mean50= -12409.3 | states=   318 | 70.2m left
+  Ep  1486 | mean50= -15324.9 | states=   320 | 67.0m left
+  Ep  1536 | mean50= -10852.0 | states=   322 | 63.7m left
+  Ep  1586 | mean50=  -9621.9 | states=   324 | 61.1m left
+  Ep  1636 | mean50= -14069.2 | states=   324 | 58.4m left
+  Ep  1686 | mean50=  -9634.0 | states=   325 | 55.6m left
+  Ep  1736 | mean50= -10557.4 | states=   325 | 53.0m left
+  Ep  1786 | mean50=  -5751.9 | states=   327 | 49.3m left
+  Ep  1836 | mean50= -11780.9 | states=   328 | 44.4m left
+  Ep  1886 | mean50= -10375.3 | states=   329 | 39.3m left
+  Ep  1936 | mean50= -11108.1 | states=   332 | 34.5m left
+  Ep  1986 | mean50=  -4257.2 | states=   332 | 30.4m left
+  Ep  2036 | mean50=  -6479.8 | states=   332 | 26.1m left
+  Ep  2086 | mean50=  -5560.0 | states=   336 | 22.0m left
+  Ep  2136 | mean50=  -5781.9 | states=   338 | 20.0m left
+  Ep  2186 | mean50=  -5239.0 | states=   338 | 17.9m left
+  Ep  2236 | mean50=  -8005.8 | states=   341 | 15.6m left
+  Ep  2286 | mean50=  -7476.2 | states=   342 | 13.0m left
+  Ep  2336 | mean50=  -4197.1 | states=   346 | 11.0m left
+  Ep  2386 | mean50=  -6383.3 | states=   346 | 8.8m left
+  Ep  2436 | mean50=  -3236.6 | states=   347 | 6.9m left
+  Ep  2486 | mean50=  -8348.0 | states=   347 | 4.7m left
+  Ep  2536 | mean50=  -9437.7 | states=   349 | 2.1m left
+  ✅ No Walls done: 1592 episodes in 99.0 min
+
+🚀  Phase: With Walls | Walls: True | Budget: 81 min
+  Ep  1103 | mean50= -12198.9 | states=  7127 | 77.3m left
+  Ep  1153 | mean50= -13285.1 | states=  7330 | 73.1m left
+  Ep  1203 | mean50=  -9431.9 | states=  7456 | 69.1m left
+  Ep  1253 | mean50= -14578.7 | states=  7629 | 65.0m left
+  Ep  1303 | mean50= -13877.2 | states=  7845 | 61.2m left
+  Ep  1353 | mean50= -15669.8 | states=  7953 | 57.3m left
+  Ep  1403 | mean50= -18858.2 | states=  8179 | 53.4m left
+  Ep  1453 | mean50= -15383.9 | states=  8373 | 49.7m left
+  Ep  1503 | mean50= -14564.1 | states=  8487 | 45.9m left
+  Ep  1553 | mean50= -13979.9 | states=  8638 | 42.2m left
+  Ep  1603 | mean50= -14972.9 | states=  8798 | 38.4m left
+  Ep  1653 | mean50= -20963.6 | states=  9020 | 34.6m left
+  Ep  1703 | mean50= -20224.2 | states=  9192 | 30.8m left
+  Ep  1753 | mean50= -15708.1 | states=  9348 | 27.1m left
+  Ep  1803 | mean50= -15426.3 | states=  9490 | 23.5m left
+  Ep  1853 | mean50= -15187.5 | states=  9685 | 19.7m left
+  Ep  1903 | mean50= -17241.8 | states=  9856 | 16.0m left
+  Ep  1953 | mean50= -19965.3 | states=  9960 | 12.2m left
+  Ep  2003 | mean50= -17187.3 | states= 10094 | 8.4m left
+  Ep  2053 | mean50= -22871.2 | states= 10246 | 4.7m left
+  Ep  2103 | mean50= -16967.1 | states= 10490 | 1.0m left
+  ✅ With Walls done: 1064 episodes in 81.1 min
+💾  Checkpoint saved (4695 episodes so far)
+
+📦  Submission ready: submission_session2.zip
+
+============================================================
+  SESSION 2 COMPLETE in 180.1 min
+  Total episodes trained: 4695
+    No-walls: 2578  |  Walls: 2117
+  Merged Q-table: 10542 states
+  Submission file: submission_session2.zip
+============================================================
+

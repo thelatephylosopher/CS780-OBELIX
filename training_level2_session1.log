@@ -1,0 +1,46 @@
+  🌱  Seeded from Level 1 Q-table: 10542 states
+
+============================================================
+  LEVEL 2 SESSION 1 | Budget: 3.0h | Prior episodes: 0
+============================================================
+
+🚀  Phase: No Walls (Blink) | Walls: False | Difficulty: 2 | Budget: 99 min
+  Ep    50 | mean50= -19927.7 | states= 10543 | 94.3m left
+  Ep   100 | mean50= -16186.9 | states= 10543 | 89.4m left
+  Ep   150 | mean50= -24851.6 | states= 10543 | 84.7m left
+  Ep   200 | mean50= -22573.6 | states= 10543 | 79.9m left
+  Ep   250 | mean50= -20982.5 | states= 10543 | 72.1m left
+  Ep   300 | mean50= -23884.1 | states= 10543 | 67.0m left
+  Ep   350 | mean50= -22334.2 | states= 10543 | 62.0m left
+  Ep   400 | mean50= -21710.1 | states= 10543 | 57.1m left
+  Ep   450 | mean50= -18032.4 | states= 10543 | 52.2m left
+  Ep   500 | mean50= -18629.8 | states= 10543 | 47.0m left
+  Ep   550 | mean50= -22280.0 | states= 10543 | 41.8m left
+  Ep   600 | mean50= -24132.3 | states= 10543 | 36.6m left
+  Ep   650 | mean50= -22065.5 | states= 10543 | 31.8m left
+  Ep   700 | mean50= -22378.0 | states= 10543 | 26.9m left
+  Ep   750 | mean50= -18599.0 | states= 10543 | 17.8m left
+  Ep   800 | mean50= -14633.6 | states= 10543 | 12.8m left
+  Ep   850 | mean50= -17520.7 | states= 10543 | 7.3m left
+  Ep   900 | mean50= -12229.8 | states= 10544 | 1.8m left
+  ✅ No Walls (Blink) done: 916 episodes in 99.1 min
+
+🚀  Phase: With Walls (Blink) | Walls: True | Difficulty: 2 | Budget: 81 min
+  Ep    50 | mean50= -29930.6 | states= 10645 | 75.1m left
+  Ep   100 | mean50= -30835.1 | states= 10763 | 69.2m left
+  Ep   150 | mean50= -30101.5 | states= 10824 | 63.3m left
+  Ep   200 | mean50= -23211.5 | states= 10915 | 57.3m left
+  Ep   250 | mean50= -27891.2 | states= 11013 | 6.7m left
+  ✅ With Walls (Blink) done: 253 episodes in 89.7 min
+💾  Checkpoint saved (1169 episodes so far)
+
+📦  Submission ready: submission_level2_session1.zip
+
+============================================================
+  LEVEL 2 SESSION 1 COMPLETE in 188.8 min
+  Total episodes trained: 1169
+    No-walls: 916  |  Walls: 253
+  Merged Q-table: 11015 states
+  Submission file: submission_level2_session1.zip
+============================================================
+

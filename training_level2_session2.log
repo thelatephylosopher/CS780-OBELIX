@@ -1,0 +1,69 @@
+♻️   Resuming from checkpoint: 1169 episodes done
+
+============================================================
+  LEVEL 2 SESSION 2 | Budget: 3.0h | Prior episodes: 1169
+============================================================
+
+🚀  Phase: No Walls (Blink) | Walls: False | Difficulty: 2 | Budget: 99 min
+  Ep   966 | mean50= -12434.4 | states= 10544 | 95.2m left
+  Ep  1016 | mean50= -13479.2 | states= 10544 | 91.7m left
+  Ep  1066 | mean50= -12401.5 | states= 10544 | 88.3m left
+  Ep  1116 | mean50= -13508.8 | states= 10544 | 84.8m left
+  Ep  1166 | mean50= -11133.0 | states= 10544 | 81.5m left
+  Ep  1216 | mean50=  -8842.2 | states= 10544 | 78.0m left
+  Ep  1266 | mean50= -15730.0 | states= 10544 | 74.3m left
+  Ep  1316 | mean50= -11830.7 | states= 10544 | 70.8m left
+  Ep  1366 | mean50= -13422.8 | states= 10544 | 67.2m left
+  Ep  1416 | mean50= -10223.7 | states= 10545 | 63.6m left
+  Ep  1466 | mean50=  -6201.1 | states= 10545 | 60.6m left
+  Ep  1516 | mean50= -14308.9 | states= 10545 | 56.9m left
+  Ep  1566 | mean50= -12702.8 | states= 10545 | 53.8m left
+  Ep  1616 | mean50=  -6935.0 | states= 10545 | 50.6m left
+  Ep  1666 | mean50=  -8353.3 | states= 10548 | 47.6m left
+  Ep  1716 | mean50= -14631.6 | states= 10548 | 44.2m left
+  Ep  1766 | mean50=  -5572.3 | states= 10548 | 41.4m left
+  Ep  1816 | mean50=  -5481.1 | states= 10548 | 38.6m left
+  Ep  1866 | mean50=  -9463.5 | states= 10548 | 35.9m left
+  Ep  1916 | mean50= -14141.7 | states= 10548 | 32.6m left
+  Ep  1966 | mean50=  -7998.7 | states= 10548 | 30.3m left
+  Ep  2016 | mean50=  -6885.3 | states= 10548 | 27.5m left
+  Ep  2066 | mean50= -11281.5 | states= 10548 | 24.4m left
+  Ep  2116 | mean50=  -8741.6 | states= 10548 | 21.8m left
+  Ep  2166 | mean50=  -5321.5 | states= 10548 | 19.4m left
+  Ep  2216 | mean50=  -9657.4 | states= 10548 | 16.6m left
+  Ep  2266 | mean50= -10727.0 | states= 10548 | 13.2m left
+  Ep  2316 | mean50= -13660.0 | states= 10548 | 10.4m left
+  Ep  2366 | mean50= -10002.9 | states= 10549 | 7.8m left
+  Ep  2416 | mean50=  -8405.5 | states= 10549 | 4.9m left
+  Ep  2466 | mean50=  -6232.2 | states= 10549 | 2.5m left
+  ✅ No Walls (Blink) done: 1593 episodes in 99.0 min
+
+🚀  Phase: With Walls (Blink) | Walls: True | Difficulty: 2 | Budget: 81 min
+  Ep   303 | mean50= -24624.7 | states= 11066 | 76.2m left
+  Ep   353 | mean50= -22864.9 | states= 11158 | 71.4m left
+  Ep   403 | mean50= -26558.0 | states= 11243 | 66.8m left
+  Ep   453 | mean50= -18336.1 | states= 11328 | 61.9m left
+  Ep   503 | mean50= -22804.1 | states= 11405 | 57.1m left
+  Ep   553 | mean50= -20797.4 | states= 11499 | 52.5m left
+  Ep   603 | mean50= -27397.7 | states= 11602 | 47.8m left
+  Ep   653 | mean50= -27054.4 | states= 11688 | 43.1m left
+  Ep   703 | mean50= -20116.8 | states= 11784 | 38.5m left
+  Ep   753 | mean50= -24362.7 | states= 11908 | 33.8m left
+  Ep   803 | mean50= -24879.6 | states= 11974 | 29.2m left
+  Ep   853 | mean50= -23087.0 | states= 12071 | 24.4m left
+  Ep   903 | mean50= -22174.4 | states= 12167 | 19.8m left
+  Ep   953 | mean50= -19876.9 | states= 12311 | 15.1m left
+  Ep  1003 | mean50= -20786.1 | states= 12409 | 7.6m left
+  ✅ With Walls (Blink) done: 770 episodes in 81.2 min
+💾  Checkpoint saved (3532 episodes so far)
+
+📦  Submission ready: submission_level2_session2.zip
+
+============================================================
+  LEVEL 2 SESSION 2 COMPLETE in 180.2 min
+  Total episodes trained: 3532
+    No-walls: 2509  |  Walls: 1023
+  Merged Q-table: 12437 states
+  Submission file: submission_level2_session2.zip
+============================================================
+
